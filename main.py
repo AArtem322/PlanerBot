@@ -1,7 +1,9 @@
+import os
+
 import telebot
-
-
-telegram_token = "8922440470:AAHeMOrLeir_N0a9cw6j6ESGXWlYYGTazuc"
+from dotenv import load_dotenv
+load_dotenv()
+telegram_token =os.getenv("BOT_TOKEN")
 bot = telebot.TeleBot(telegram_token)
 
 
